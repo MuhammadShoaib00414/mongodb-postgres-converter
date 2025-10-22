@@ -1,0 +1,1032 @@
+{
+  "failed_jobs": [
+    {
+      "_id": "08915423-7b90-4c7b-9aff-33b40106efc8",
+      "uuid": "12304791-a234-4005-a930-d5171484781b",
+      "connection": "database",
+      "queue": "default",
+      "payload": "payload_0",
+      "exception": "RuntimeException: Something went wrong",
+      "failed_at": "2025-08-16T14:17:39.127756"
+    },
+    {
+      "_id": "e35b6e35-5424-483a-a409-7e4c929ea3aa",
+      "uuid": "8d89a958-cf07-49ef-8ac1-5fdbd016f54b",
+      "connection": "database",
+      "queue": "default",
+      "payload": "payload_1",
+      "exception": "RuntimeException: Something went wrong",
+      "failed_at": "2025-08-19T14:17:39.128404"
+    },
+    {
+      "_id": "a24e5efe-644a-4bae-b2f6-fd3404d8c628",
+      "uuid": "4f6ff20d-8272-4144-9f4b-9f52aa11afb6",
+      "connection": "database",
+      "queue": "default",
+      "payload": "payload_2",
+      "exception": "RuntimeException: Something went wrong",
+      "failed_at": "2025-10-20T14:17:39.128489"
+    },
+    {
+      "_id": "9e52e712-036b-4b9e-9e3b-121dc76bf97a",
+      "uuid": "ab63d9e1-130c-4d8b-8b08-35ece8596ca4",
+      "connection": "database",
+      "queue": "default",
+      "payload": "payload_3",
+      "exception": "RuntimeException: Something went wrong",
+      "failed_at": "2025-08-28T14:17:39.128841"
+    },
+    {
+      "_id": "bd9e2d98-541b-48a8-b336-69b2bae45134",
+      "uuid": "bae0d116-7398-43d6-94f8-68c0d3469250",
+      "connection": "database",
+      "queue": "default",
+      "payload": "payload_4",
+      "exception": "RuntimeException: Something went wrong",
+      "failed_at": "2025-08-29T14:17:39.128888"
+    },
+    {
+      "_id": "e5d94d66-a8b0-409f-8097-ac63d25bfa96",
+      "uuid": "fc35bb43-283d-4a95-ad36-1632a2fc6dc9",
+      "connection": "database",
+      "queue": "default",
+      "payload": "payload_5",
+      "exception": "RuntimeException: Something went wrong",
+      "failed_at": "2025-07-14T14:17:39.129043"
+    },
+    {
+      "_id": "56279907-ebe7-42da-a0bc-a43cf5500d14",
+      "uuid": "b996f1db-0539-4c7a-aa2f-cb6ab21d7449",
+      "connection": "database",
+      "queue": "default",
+      "payload": "payload_6",
+      "exception": "RuntimeException: Something went wrong",
+      "failed_at": "2025-07-22T14:17:39.129087"
+    },
+    {
+      "_id": "80ca124d-8217-4c33-9dd4-2654387348ac",
+      "uuid": "159b0fc0-c6eb-4708-97dd-a205510b6797",
+      "connection": "database",
+      "queue": "default",
+      "payload": "payload_7",
+      "exception": "RuntimeException: Something went wrong",
+      "failed_at": "2025-10-18T14:17:39.129111"
+    },
+    {
+      "_id": "8a5f1acc-fe51-4c94-b097-92912e9188ff",
+      "uuid": "f449098b-63e6-4424-885f-21fee2491caa",
+      "connection": "database",
+      "queue": "default",
+      "payload": "payload_8",
+      "exception": "RuntimeException: Something went wrong",
+      "failed_at": "2025-10-21T14:17:39.129161"
+    },
+    {
+      "_id": "005215ee-5417-4294-8920-d44dd1c035a9",
+      "uuid": "b3936c9c-564c-4862-840a-a8177e0c46b3",
+      "connection": "database",
+      "queue": "default",
+      "payload": "payload_9",
+      "exception": "RuntimeException: Something went wrong",
+      "failed_at": "2025-08-26T14:17:39.129187"
+    }
+  ],
+  "jobs": [
+    {
+      "_id": "f40acc87-f2af-4e19-b900-fb03bd314b7c",
+      "queue": "high",
+      "payload": "job_payload_0",
+      "attempts": 2,
+      "reserved_at": 1761142659,
+      "available_at": 1761142659,
+      "created_at": 1761142659
+    },
+    {
+      "_id": "b18a7b4d-712f-43a6-8093-1b01570a4513",
+      "queue": "high",
+      "payload": "job_payload_1",
+      "attempts": 1,
+      "reserved_at": 1761142659,
+      "available_at": 1761142659,
+      "created_at": 1761142659
+    },
+    {
+      "_id": "646af2c2-2c2f-49a0-ac57-de499f4ed5d9",
+      "queue": "high",
+      "payload": "job_payload_2",
+      "attempts": 2,
+      "reserved_at": 1761142659,
+      "available_at": 1761142659,
+      "created_at": 1761142659
+    },
+    {
+      "_id": "97e5b8b7-8c39-417e-afb0-fc512213776d",
+      "queue": "high",
+      "payload": "job_payload_3",
+      "attempts": 3,
+      "reserved_at": 1761142659,
+      "available_at": 1761142659,
+      "created_at": 1761142659
+    },
+    {
+      "_id": "f80eb5e7-e558-4b0a-965b-a654efd6bb3e",
+      "queue": "high",
+      "payload": "job_payload_4",
+      "attempts": 3,
+      "reserved_at": 1761142659,
+      "available_at": 1761142659,
+      "created_at": 1761142659
+    },
+    {
+      "_id": "9642427e-f064-47a4-9962-04249998bf4b",
+      "queue": "high",
+      "payload": "job_payload_5",
+      "attempts": 3,
+      "reserved_at": 1761142659,
+      "available_at": 1761142659,
+      "created_at": 1761142659
+    },
+    {
+      "_id": "d43daf7b-be5d-4ab1-908d-f9b317397669",
+      "queue": "high",
+      "payload": "job_payload_6",
+      "attempts": 2,
+      "reserved_at": 1761142659,
+      "available_at": 1761142659,
+      "created_at": 1761142659
+    },
+    {
+      "_id": "3e1dec1b-65cc-4687-bb9c-c41ec3aacec3",
+      "queue": "high",
+      "payload": "job_payload_7",
+      "attempts": 2,
+      "reserved_at": 1761142659,
+      "available_at": 1761142659,
+      "created_at": 1761142659
+    },
+    {
+      "_id": "64ab5d89-ca8b-45ac-83cb-389260e6913a",
+      "queue": "high",
+      "payload": "job_payload_8",
+      "attempts": 1,
+      "reserved_at": 1761142659,
+      "available_at": 1761142659,
+      "created_at": 1761142659
+    },
+    {
+      "_id": "24466753-40c0-48e5-b0a6-bee0d34748da",
+      "queue": "high",
+      "payload": "job_payload_9",
+      "attempts": 3,
+      "reserved_at": 1761142659,
+      "available_at": 1761142659,
+      "created_at": 1761142659
+    }
+  ],
+  "migrations": [
+    {
+      "_id": 1,
+      "migration": "2023_01_01_000001_create_table_1",
+      "batch": 1
+    },
+    {
+      "_id": 2,
+      "migration": "2023_01_01_000002_create_table_2",
+      "batch": 1
+    },
+    {
+      "_id": 3,
+      "migration": "2023_01_01_000003_create_table_3",
+      "batch": 1
+    },
+    {
+      "_id": 4,
+      "migration": "2023_01_01_000004_create_table_4",
+      "batch": 1
+    },
+    {
+      "_id": 5,
+      "migration": "2023_01_01_000005_create_table_5",
+      "batch": 1
+    },
+    {
+      "_id": 6,
+      "migration": "2023_01_01_000006_create_table_6",
+      "batch": 1
+    },
+    {
+      "_id": 7,
+      "migration": "2023_01_01_000007_create_table_7",
+      "batch": 1
+    },
+    {
+      "_id": 8,
+      "migration": "2023_01_01_000008_create_table_8",
+      "batch": 1
+    },
+    {
+      "_id": 9,
+      "migration": "2023_01_01_000009_create_table_9",
+      "batch": 1
+    },
+    {
+      "_id": 10,
+      "migration": "2023_01_01_0000010_create_table_10",
+      "batch": 1
+    }
+  ],
+  "notifications": [
+    {
+      "_id": "01bc40c5-e169-476b-93bb-039a34614715",
+      "type": "App\\Notifications\\UserNotification",
+      "notifiable_type": "App\\Models\\User",
+      "notifiable_id": 6,
+      "data": {
+        "message": "Notification 0"
+      },
+      "read_at": null,
+      "created_at": "2025-08-04T14:17:39.129328",
+      "updated_at": "2025-10-04T14:17:39.129332"
+    },
+    {
+      "_id": "d773bb40-e6aa-49f4-89e6-466fc9bd401e",
+      "type": "App\\Notifications\\UserNotification",
+      "notifiable_type": "App\\Models\\User",
+      "notifiable_id": 7,
+      "data": {
+        "message": "Notification 1"
+      },
+      "read_at": null,
+      "created_at": "2025-10-09T14:17:39.129362",
+      "updated_at": "2025-10-05T14:17:39.129366"
+    },
+    {
+      "_id": "ba0840a8-4eb2-42ff-bc87-c2025c8336d0",
+      "type": "App\\Notifications\\UserNotification",
+      "notifiable_type": "App\\Models\\User",
+      "notifiable_id": 1,
+      "data": {
+        "message": "Notification 2"
+      },
+      "read_at": null,
+      "created_at": "2025-09-06T14:17:39.129391",
+      "updated_at": "2025-09-01T14:17:39.129394"
+    },
+    {
+      "_id": "421a5edc-02e3-47e8-8d2a-b7fef0e54980",
+      "type": "App\\Notifications\\UserNotification",
+      "notifiable_type": "App\\Models\\User",
+      "notifiable_id": 8,
+      "data": {
+        "message": "Notification 3"
+      },
+      "read_at": null,
+      "created_at": "2025-09-20T14:17:39.129404",
+      "updated_at": "2025-08-07T14:17:39.129408"
+    },
+    {
+      "_id": "7c39f7e6-4733-4a9a-bc05-09f0d4d9ed42",
+      "type": "App\\Notifications\\UserNotification",
+      "notifiable_type": "App\\Models\\User",
+      "notifiable_id": 4,
+      "data": {
+        "message": "Notification 4"
+      },
+      "read_at": null,
+      "created_at": "2025-07-19T14:17:39.129438",
+      "updated_at": "2025-09-29T14:17:39.129442"
+    },
+    {
+      "_id": "13afeaa9-2590-4235-89e9-7f282f1fbb89",
+      "type": "App\\Notifications\\UserNotification",
+      "notifiable_type": "App\\Models\\User",
+      "notifiable_id": 9,
+      "data": {
+        "message": "Notification 5"
+      },
+      "read_at": null,
+      "created_at": "2025-10-12T14:17:39.129462",
+      "updated_at": "2025-09-29T14:17:39.129465"
+    },
+    {
+      "_id": "ec9c95bb-2d48-47b3-b3c1-d53bf8e35247",
+      "type": "App\\Notifications\\UserNotification",
+      "notifiable_type": "App\\Models\\User",
+      "notifiable_id": 2,
+      "data": {
+        "message": "Notification 6"
+      },
+      "read_at": null,
+      "created_at": "2025-08-05T14:17:39.129473",
+      "updated_at": "2025-09-27T14:17:39.129477"
+    },
+    {
+      "_id": "160d79ef-df54-4188-88d6-c5aec24903da",
+      "type": "App\\Notifications\\UserNotification",
+      "notifiable_type": "App\\Models\\User",
+      "notifiable_id": 9,
+      "data": {
+        "message": "Notification 7"
+      },
+      "read_at": null,
+      "created_at": "2025-08-14T14:17:39.129491",
+      "updated_at": "2025-08-19T14:17:39.129495"
+    },
+    {
+      "_id": "bb44a0f3-2b8e-40eb-a38f-852cc35797c1",
+      "type": "App\\Notifications\\UserNotification",
+      "notifiable_type": "App\\Models\\User",
+      "notifiable_id": 2,
+      "data": {
+        "message": "Notification 8"
+      },
+      "read_at": null,
+      "created_at": "2025-09-12T14:17:39.129522",
+      "updated_at": "2025-09-20T14:17:39.129525"
+    },
+    {
+      "_id": "a3ce3371-a6f1-48e8-b3a0-81d927ff22df",
+      "type": "App\\Notifications\\UserNotification",
+      "notifiable_type": "App\\Models\\User",
+      "notifiable_id": 8,
+      "data": {
+        "message": "Notification 9"
+      },
+      "read_at": null,
+      "created_at": "2025-09-19T14:17:39.129532",
+      "updated_at": "2025-08-02T14:17:39.129534"
+    }
+  ],
+  "password_resets": [
+    {
+      "_id": "bb6c0918-3f23-4392-8dcf-2f332acc6c11",
+      "email": "user0@example.com",
+      "token": "70ff046a-420d-4b84-a5d3-53f6ec830499",
+      "created_at": "2025-08-16T14:17:39.129549"
+    },
+    {
+      "_id": "6fa9336a-5f5e-4b01-b041-38bb61a392e1",
+      "email": "user1@example.com",
+      "token": "e73d830c-83a3-4754-9a04-e3d58c69b806",
+      "created_at": "2025-08-28T14:17:39.129576"
+    },
+    {
+      "_id": "f298fad9-f446-45f8-8b81-311df54f679e",
+      "email": "user2@example.com",
+      "token": "a47c754f-dcff-42f5-92fc-10ca10aaf189",
+      "created_at": "2025-10-07T14:17:39.129593"
+    },
+    {
+      "_id": "10a225dd-4363-44af-b435-2ff295123573",
+      "email": "user3@example.com",
+      "token": "bf19edda-7cb2-4fb5-b65f-65e69bb7106b",
+      "created_at": "2025-10-20T14:17:39.129608"
+    },
+    {
+      "_id": "a24e244e-cb6c-4c9e-b590-701f3f863ff3",
+      "email": "user4@example.com",
+      "token": "c98eac38-86c4-4674-963c-62c9531310df",
+      "created_at": "2025-10-21T14:17:39.129630"
+    },
+    {
+      "_id": "c91a6c4c-695e-451c-b59d-8d7280935450",
+      "email": "user5@example.com",
+      "token": "190b5b4f-bca3-4493-b90e-da0269b7fc22",
+      "created_at": "2025-10-06T14:17:39.129646"
+    },
+    {
+      "_id": "489be5c6-11bd-498c-aa36-bb3a09f94878",
+      "email": "user6@example.com",
+      "token": "76cc12ce-d2c5-4649-a496-3224021d7b32",
+      "created_at": "2025-07-28T14:17:39.129666"
+    },
+    {
+      "_id": "dc07c91b-335d-4346-b226-7fad0a6d7ecc",
+      "email": "user7@example.com",
+      "token": "cda095c6-d729-4cca-b112-9dc5b1e63e6c",
+      "created_at": "2025-10-10T14:17:39.129687"
+    },
+    {
+      "_id": "bd41c49e-e689-4ef4-a74b-785542884b4e",
+      "email": "user8@example.com",
+      "token": "930371a8-481d-41fa-ad87-2bbc257e34d6",
+      "created_at": "2025-09-23T14:17:39.129702"
+    },
+    {
+      "_id": "f943770b-bbab-4a13-914d-3ae2e9a5a4c2",
+      "email": "user9@example.com",
+      "token": "8a24ac5e-00f8-41cf-adc8-a7375381b995",
+      "created_at": "2025-07-30T14:17:39.129716"
+    }
+  ],
+  "personal_access_tokens": [
+    {
+      "_id": "f5969be0-9b27-4047-af09-aa3e686c6274",
+      "tokenable_type": "App\\Models\\User",
+      "tokenable_id": 1,
+      "name": "access_token_0",
+      "token": "21963a7b768b424b944558b851602b67",
+      "abilities": [
+        "read",
+        "write"
+      ],
+      "last_used_at": "2025-07-29T14:17:39.129752",
+      "created_at": "2025-09-05T14:17:39.129757",
+      "updated_at": "2025-09-13T14:17:39.129760"
+    },
+    {
+      "_id": "bbf0048f-42f9-4ffd-b0dc-79b109c32835",
+      "tokenable_type": "App\\Models\\User",
+      "tokenable_id": 4,
+      "name": "access_token_1",
+      "token": "4f6825a50d3742f3a34ad7104578c9dd",
+      "abilities": [
+        "read",
+        "write"
+      ],
+      "last_used_at": "2025-07-31T14:17:39.129789",
+      "created_at": "2025-08-17T14:17:39.129793",
+      "updated_at": "2025-09-12T14:17:39.129797"
+    },
+    {
+      "_id": "0911258e-3361-4e41-9e13-3e9d5d0b74c2",
+      "tokenable_type": "App\\Models\\User",
+      "tokenable_id": 9,
+      "name": "access_token_2",
+      "token": "ed80dbb64dd84689a2a883675304b094",
+      "abilities": [
+        "read",
+        "write"
+      ],
+      "last_used_at": "2025-09-25T14:17:39.129825",
+      "created_at": "2025-08-19T14:17:39.129829",
+      "updated_at": "2025-09-12T14:17:39.129833"
+    },
+    {
+      "_id": "37064c61-8e7d-4d0a-8aa0-14a62dbc3846",
+      "tokenable_type": "App\\Models\\User",
+      "tokenable_id": 2,
+      "name": "access_token_3",
+      "token": "d7a9a0b1a1b64bedb826c0ff9250b9d1",
+      "abilities": [
+        "read",
+        "write"
+      ],
+      "last_used_at": "2025-09-12T14:17:39.129865",
+      "created_at": "2025-07-23T14:17:39.129869",
+      "updated_at": "2025-07-17T14:17:39.129872"
+    },
+    {
+      "_id": "a1753aa9-4b0b-4140-972a-bcac52ec170b",
+      "tokenable_type": "App\\Models\\User",
+      "tokenable_id": 7,
+      "name": "access_token_4",
+      "token": "cdc7bd84a0d54aab99143c341183578a",
+      "abilities": [
+        "read",
+        "write"
+      ],
+      "last_used_at": "2025-08-14T14:17:39.129904",
+      "created_at": "2025-10-02T14:17:39.129908",
+      "updated_at": "2025-09-13T14:17:39.129912"
+    },
+    {
+      "_id": "e03a27d6-890e-4763-ada8-65c2d3e3d37e",
+      "tokenable_type": "App\\Models\\User",
+      "tokenable_id": 6,
+      "name": "access_token_5",
+      "token": "c1c8a39e999742cc976da625c35a872a",
+      "abilities": [
+        "read",
+        "write"
+      ],
+      "last_used_at": "2025-09-19T14:17:39.129942",
+      "created_at": "2025-10-01T14:17:39.129951",
+      "updated_at": "2025-08-27T14:17:39.129955"
+    },
+    {
+      "_id": "c9fcefcb-1977-48e9-b8ef-d0f179bf386d",
+      "tokenable_type": "App\\Models\\User",
+      "tokenable_id": 1,
+      "name": "access_token_6",
+      "token": "f33b18ddf9e14a2e85d092ff26678350",
+      "abilities": [
+        "read",
+        "write"
+      ],
+      "last_used_at": "2025-10-14T14:17:39.129990",
+      "created_at": "2025-10-02T14:17:39.129993",
+      "updated_at": "2025-09-07T14:17:39.129995"
+    },
+    {
+      "_id": "05387060-6c90-4930-bc37-039786520997",
+      "tokenable_type": "App\\Models\\User",
+      "tokenable_id": 10,
+      "name": "access_token_7",
+      "token": "5ff3a607b83f461bb6ee42793cdc8d75",
+      "abilities": [
+        "read",
+        "write"
+      ],
+      "last_used_at": "2025-07-18T14:17:39.130013",
+      "created_at": "2025-07-17T14:17:39.130017",
+      "updated_at": "2025-10-02T14:17:39.130019"
+    },
+    {
+      "_id": "f528ae17-35d2-4332-a644-0cba3fe2ec27",
+      "tokenable_type": "App\\Models\\User",
+      "tokenable_id": 2,
+      "name": "access_token_8",
+      "token": "dbec2473dbe24b96b564038a8bd6e8ca",
+      "abilities": [
+        "read",
+        "write"
+      ],
+      "last_used_at": "2025-09-29T14:17:39.130034",
+      "created_at": "2025-08-02T14:17:39.130037",
+      "updated_at": "2025-08-13T14:17:39.130055"
+    },
+    {
+      "_id": "b43e2c9e-ab20-4d8d-b78d-2a5198209eb3",
+      "tokenable_type": "App\\Models\\User",
+      "tokenable_id": 9,
+      "name": "access_token_9",
+      "token": "f31d93c2421a463ebe8efc36f77e381d",
+      "abilities": [
+        "read",
+        "write"
+      ],
+      "last_used_at": "2025-09-05T14:17:39.130087",
+      "created_at": "2025-09-13T14:17:39.130091",
+      "updated_at": "2025-08-18T14:17:39.130094"
+    }
+  ],
+  "subscriptions": [
+    {
+      "_id": "50448c11-a54e-4a72-851a-a423f5199790",
+      "user_id": 7,
+      "name": "Plan_0",
+      "stripe_id": "sub_abcb339d",
+      "stripe_status": "active",
+      "stripe_price": "price_b90c34",
+      "quantity": 3,
+      "trial_ends_at": "2025-08-07T14:17:39.130144",
+      "ends_at": null,
+      "created_at": "2025-07-29T14:17:39.130157",
+      "updated_at": "2025-08-14T14:17:39.130160"
+    },
+    {
+      "_id": "f4081ece-45c8-4bdd-a40b-2a9da15637ab",
+      "user_id": 4,
+      "name": "Plan_1",
+      "stripe_id": "sub_f9bfc33a",
+      "stripe_status": "active",
+      "stripe_price": "price_9b0e84",
+      "quantity": 2,
+      "trial_ends_at": "2025-09-17T14:17:39.130206",
+      "ends_at": null,
+      "created_at": "2025-07-19T14:17:39.130210",
+      "updated_at": "2025-09-25T14:17:39.130215"
+    },
+    {
+      "_id": "b5291161-b2a3-4d32-b7dc-082d5691a216",
+      "user_id": 10,
+      "name": "Plan_2",
+      "stripe_id": "sub_57749562",
+      "stripe_status": "canceled",
+      "stripe_price": "price_972e31",
+      "quantity": 1,
+      "trial_ends_at": "2025-10-02T14:17:39.130257",
+      "ends_at": null,
+      "created_at": "2025-08-29T14:17:39.130261",
+      "updated_at": "2025-07-18T14:17:39.130264"
+    },
+    {
+      "_id": "fe5bbdb7-246a-454c-8370-779d3a8e397c",
+      "user_id": 4,
+      "name": "Plan_3",
+      "stripe_id": "sub_d34ec291",
+      "stripe_status": "trialing",
+      "stripe_price": "price_839f40",
+      "quantity": 2,
+      "trial_ends_at": "2025-08-25T14:17:39.130308",
+      "ends_at": null,
+      "created_at": "2025-09-12T14:17:39.130312",
+      "updated_at": "2025-09-24T14:17:39.130316"
+    },
+    {
+      "_id": "7f467843-ec4c-426e-bd02-8320c6ebbe7f",
+      "user_id": 5,
+      "name": "Plan_4",
+      "stripe_id": "sub_0d8ff32b",
+      "stripe_status": "trialing",
+      "stripe_price": "price_de1f1f",
+      "quantity": 1,
+      "trial_ends_at": "2025-09-05T14:17:39.130358",
+      "ends_at": null,
+      "created_at": "2025-09-06T14:17:39.130362",
+      "updated_at": "2025-07-22T14:17:39.130366"
+    },
+    {
+      "_id": "ba4b02e1-9564-41ab-8b15-698e3d150e9f",
+      "user_id": 5,
+      "name": "Plan_5",
+      "stripe_id": "sub_ae14cae6",
+      "stripe_status": "trialing",
+      "stripe_price": "price_33ea2a",
+      "quantity": 1,
+      "trial_ends_at": "2025-09-01T14:17:39.130408",
+      "ends_at": null,
+      "created_at": "2025-08-17T14:17:39.130412",
+      "updated_at": "2025-08-20T14:17:39.130416"
+    },
+    {
+      "_id": "4056f3f2-e695-48fd-9174-a1f756122b50",
+      "user_id": 7,
+      "name": "Plan_6",
+      "stripe_id": "sub_4af8f905",
+      "stripe_status": "active",
+      "stripe_price": "price_782fcd",
+      "quantity": 1,
+      "trial_ends_at": "2025-10-08T14:17:39.130460",
+      "ends_at": null,
+      "created_at": "2025-07-30T14:17:39.130463",
+      "updated_at": "2025-09-13T14:17:39.130465"
+    },
+    {
+      "_id": "e47774f2-bdc5-47da-8fa5-559e73445006",
+      "user_id": 1,
+      "name": "Plan_7",
+      "stripe_id": "sub_3e5dee89",
+      "stripe_status": "canceled",
+      "stripe_price": "price_2a80c0",
+      "quantity": 1,
+      "trial_ends_at": "2025-09-02T14:17:39.130487",
+      "ends_at": null,
+      "created_at": "2025-08-27T14:17:39.130492",
+      "updated_at": "2025-08-30T14:17:39.130495"
+    },
+    {
+      "_id": "3d1ea236-e238-4607-9cd7-f940a26e25f5",
+      "user_id": 9,
+      "name": "Plan_8",
+      "stripe_id": "sub_3f37decd",
+      "stripe_status": "trialing",
+      "stripe_price": "price_3fbefc",
+      "quantity": 1,
+      "trial_ends_at": "2025-08-04T14:17:39.130519",
+      "ends_at": null,
+      "created_at": "2025-09-13T14:17:39.130521",
+      "updated_at": "2025-10-14T14:17:39.130523"
+    },
+    {
+      "_id": "d4528732-ddea-4172-aed7-1202231feaa7",
+      "user_id": 6,
+      "name": "Plan_9",
+      "stripe_id": "sub_5d51045e",
+      "stripe_status": "canceled",
+      "stripe_price": "price_f98091",
+      "quantity": 1,
+      "trial_ends_at": "2025-09-07T14:17:39.130542",
+      "ends_at": null,
+      "created_at": "2025-07-25T14:17:39.130546",
+      "updated_at": "2025-09-24T14:17:39.130550"
+    }
+  ],
+  "subscription_items": [
+    {
+      "_id": "a56f1add-28c8-4a6a-b70f-fac1178f5398",
+      "subscription_id": "sub_179a4fd6",
+      "stripe_id": "item_d400e047",
+      "stripe_product": "prod_068262",
+      "stripe_price": "price_e94abe",
+      "quantity": 4,
+      "created_at": "2025-09-24T14:17:39.130597",
+      "updated_at": "2025-10-19T14:17:39.130602"
+    },
+    {
+      "_id": "389142b7-1042-48a6-9243-e39149c1d0b5",
+      "subscription_id": "sub_1fc58b98",
+      "stripe_id": "item_59149423",
+      "stripe_product": "prod_dbf4a2",
+      "stripe_price": "price_5a6a51",
+      "quantity": 5,
+      "created_at": "2025-09-14T14:17:39.130637",
+      "updated_at": "2025-09-09T14:17:39.130641"
+    },
+    {
+      "_id": "ac7197a2-13dd-4526-b5d2-b1345e266a5f",
+      "subscription_id": "sub_dfd5d8de",
+      "stripe_id": "item_39f6475b",
+      "stripe_product": "prod_2232a5",
+      "stripe_price": "price_f4c8b2",
+      "quantity": 2,
+      "created_at": "2025-10-17T14:17:39.130685",
+      "updated_at": "2025-10-04T14:17:39.130690"
+    },
+    {
+      "_id": "4a706639-4023-4466-a554-0807c23f8f64",
+      "subscription_id": "sub_a092c48f",
+      "stripe_id": "item_a6bd9f50",
+      "stripe_product": "prod_81139b",
+      "stripe_price": "price_7ca96f",
+      "quantity": 5,
+      "created_at": "2025-09-15T14:17:39.130724",
+      "updated_at": "2025-10-18T14:17:39.130727"
+    },
+    {
+      "_id": "1ba55bd8-3bfb-45e1-80d2-1d61f1642081",
+      "subscription_id": "sub_328c8bdb",
+      "stripe_id": "item_de61430c",
+      "stripe_product": "prod_5d3700",
+      "stripe_price": "price_baae46",
+      "quantity": 1,
+      "created_at": "2025-07-26T14:17:39.130762",
+      "updated_at": "2025-08-14T14:17:39.130767"
+    },
+    {
+      "_id": "70edac8c-4f4f-4dec-80e2-3f2bedf3cacb",
+      "subscription_id": "sub_33d3889c",
+      "stripe_id": "item_61f9ac64",
+      "stripe_product": "prod_e66b5a",
+      "stripe_price": "price_6c6aab",
+      "quantity": 5,
+      "created_at": "2025-07-31T14:17:39.130815",
+      "updated_at": "2025-08-06T14:17:39.130818"
+    },
+    {
+      "_id": "b8016ffc-6b74-4378-aa78-9f2e1a4ee31b",
+      "subscription_id": "sub_2a63211a",
+      "stripe_id": "item_427e1354",
+      "stripe_product": "prod_3c87da",
+      "stripe_price": "price_3f7207",
+      "quantity": 5,
+      "created_at": "2025-10-06T14:17:39.130842",
+      "updated_at": "2025-08-28T14:17:39.130855"
+    },
+    {
+      "_id": "86dda33b-53a6-4226-b7f0-a027536f7c33",
+      "subscription_id": "sub_a7a8a1b2",
+      "stripe_id": "item_c52411e8",
+      "stripe_product": "prod_9da3ea",
+      "stripe_price": "price_5a4d25",
+      "quantity": 4,
+      "created_at": "2025-07-18T14:17:39.130897",
+      "updated_at": "2025-09-08T14:17:39.130901"
+    },
+    {
+      "_id": "de82bc22-6abd-4f99-930b-e51bed2ab93b",
+      "subscription_id": "sub_f1a993cf",
+      "stripe_id": "item_2e6ab230",
+      "stripe_product": "prod_32ef19",
+      "stripe_price": "price_ad9bb6",
+      "quantity": 2,
+      "created_at": "2025-08-10T14:17:39.130935",
+      "updated_at": "2025-10-11T14:17:39.130939"
+    },
+    {
+      "_id": "514c2896-0acb-480d-b0ad-f06d3060b701",
+      "subscription_id": "sub_8501005f",
+      "stripe_id": "item_27a33a76",
+      "stripe_product": "prod_749619",
+      "stripe_price": "price_eb59f9",
+      "quantity": 2,
+      "created_at": "2025-07-14T14:17:39.131003",
+      "updated_at": "2025-09-09T14:17:39.131007"
+    }
+  ],
+  "users": [
+    {
+      "_id": 1,
+      "name": "User 1",
+      "email": "user1@example.com",
+      "email_verified_at": "2025-09-08T14:17:39.131011",
+      "password": "hashed_password_1",
+      "remember_token": "d836245497",
+      "created_at": "2025-08-16T14:17:39.131040",
+      "updated_at": "2025-08-20T14:17:39.131044",
+      "stripe_id": "cus_9e772464",
+      "pm_type": "card",
+      "pm_last_four": "6407",
+      "trial_ends_at": "2025-10-20T14:17:39.131057"
+    },
+    {
+      "_id": 2,
+      "name": "User 2",
+      "email": "user2@example.com",
+      "email_verified_at": "2025-09-29T14:17:39.131064",
+      "password": "hashed_password_2",
+      "remember_token": "013bd6b3f9",
+      "created_at": "2025-08-05T14:17:39.131090",
+      "updated_at": "2025-08-09T14:17:39.131105",
+      "stripe_id": "cus_d3c88453",
+      "pm_type": "card",
+      "pm_last_four": "7509",
+      "trial_ends_at": "2025-10-07T14:17:39.131129"
+    },
+    {
+      "_id": 3,
+      "name": "User 3",
+      "email": "user3@example.com",
+      "email_verified_at": "2025-10-17T14:17:39.131133",
+      "password": "hashed_password_3",
+      "remember_token": "a8613f098e",
+      "created_at": "2025-08-01T14:17:39.131142",
+      "updated_at": "2025-08-09T14:17:39.131146",
+      "stripe_id": "cus_c89f1601",
+      "pm_type": "card",
+      "pm_last_four": "1016",
+      "trial_ends_at": "2025-09-19T14:17:39.131161"
+    },
+    {
+      "_id": 4,
+      "name": "User 4",
+      "email": "user4@example.com",
+      "email_verified_at": "2025-09-29T14:17:39.131166",
+      "password": "hashed_password_4",
+      "remember_token": "756b39ddc3",
+      "created_at": "2025-08-27T14:17:39.131191",
+      "updated_at": "2025-07-17T14:17:39.131195",
+      "stripe_id": "cus_672c978c",
+      "pm_type": "card",
+      "pm_last_four": "4717",
+      "trial_ends_at": "2025-08-15T14:17:39.131207"
+    },
+    {
+      "_id": 5,
+      "name": "User 5",
+      "email": "user5@example.com",
+      "email_verified_at": "2025-08-30T14:17:39.131212",
+      "password": "hashed_password_5",
+      "remember_token": "fbb261840a",
+      "created_at": "2025-08-31T14:17:39.131223",
+      "updated_at": "2025-08-17T14:17:39.131226",
+      "stripe_id": "cus_f3e9e43f",
+      "pm_type": "card",
+      "pm_last_four": "1669",
+      "trial_ends_at": "2025-08-27T14:17:39.131239"
+    },
+    {
+      "_id": 6,
+      "name": "User 6",
+      "email": "user6@example.com",
+      "email_verified_at": "2025-08-13T14:17:39.131244",
+      "password": "hashed_password_6",
+      "remember_token": "6a7a1936c3",
+      "created_at": "2025-09-25T14:17:39.131258",
+      "updated_at": "2025-09-23T14:17:39.131261",
+      "stripe_id": "cus_faad504c",
+      "pm_type": "card",
+      "pm_last_four": "3234",
+      "trial_ends_at": "2025-07-19T14:17:39.131270"
+    },
+    {
+      "_id": 7,
+      "name": "User 7",
+      "email": "user7@example.com",
+      "email_verified_at": "2025-08-28T14:17:39.131275",
+      "password": "hashed_password_7",
+      "remember_token": "ddc6f8dd8f",
+      "created_at": "2025-08-12T14:17:39.131294",
+      "updated_at": "2025-10-09T14:17:39.131298",
+      "stripe_id": "cus_fee6cb09",
+      "pm_type": "card",
+      "pm_last_four": "7946",
+      "trial_ends_at": "2025-08-05T14:17:39.131331"
+    },
+    {
+      "_id": 8,
+      "name": "User 8",
+      "email": "user8@example.com",
+      "email_verified_at": "2025-10-21T14:17:39.131338",
+      "password": "hashed_password_8",
+      "remember_token": "03d1ddded6",
+      "created_at": "2025-10-13T14:17:39.131356",
+      "updated_at": "2025-07-28T14:17:39.131359",
+      "stripe_id": "cus_6f8abc0f",
+      "pm_type": "card",
+      "pm_last_four": "7907",
+      "trial_ends_at": "2025-07-15T14:17:39.131386"
+    },
+    {
+      "_id": 9,
+      "name": "User 9",
+      "email": "user9@example.com",
+      "email_verified_at": "2025-08-29T14:17:39.131394",
+      "password": "hashed_password_9",
+      "remember_token": "d0135b49fe",
+      "created_at": "2025-10-04T14:17:39.131419",
+      "updated_at": "2025-08-22T14:17:39.131423",
+      "stripe_id": "cus_6435d6ef",
+      "pm_type": "card",
+      "pm_last_four": "1707",
+      "trial_ends_at": "2025-09-22T14:17:39.131434"
+    },
+    {
+      "_id": 10,
+      "name": "User 10",
+      "email": "user10@example.com",
+      "email_verified_at": "2025-09-20T14:17:39.131440",
+      "password": "hashed_password_10",
+      "remember_token": "ca85a4cfbf",
+      "created_at": "2025-07-25T14:17:39.131451",
+      "updated_at": "2025-07-31T14:17:39.131455",
+      "stripe_id": "cus_eef7e75f",
+      "pm_type": "card",
+      "pm_last_four": "1987",
+      "trial_ends_at": "2025-10-11T14:17:39.131465"
+    }
+  ],
+  "websockets_statistics_entries": [
+    {
+      "_id": "b24b8f7d-c05c-460d-9d20-84f4cd5ae699",
+      "app_id": "app_0",
+      "peak_connection_count": 58,
+      "websocket_message_count": 134,
+      "api_message_count": 224,
+      "created_at": "2025-08-26T14:17:39.131488",
+      "updated_at": "2025-08-16T14:17:39.131492"
+    },
+    {
+      "_id": "d8f6fdb7-0f20-4476-ad4d-c73085d838fc",
+      "app_id": "app_1",
+      "peak_connection_count": 39,
+      "websocket_message_count": 416,
+      "api_message_count": 77,
+      "created_at": "2025-07-25T14:17:39.131525",
+      "updated_at": "2025-09-08T14:17:39.131529"
+    },
+    {
+      "_id": "daf0f72d-83a2-4b5d-bdfb-9f95e244bff4",
+      "app_id": "app_2",
+      "peak_connection_count": 14,
+      "websocket_message_count": 298,
+      "api_message_count": 283,
+      "created_at": "2025-09-12T14:17:39.131544",
+      "updated_at": "2025-07-15T14:17:39.131546"
+    },
+    {
+      "_id": "bac31fdf-944c-431c-8a1f-7f03c99d3d2c",
+      "app_id": "app_3",
+      "peak_connection_count": 27,
+      "websocket_message_count": 154,
+      "api_message_count": 28,
+      "created_at": "2025-09-26T14:17:39.131557",
+      "updated_at": "2025-07-30T14:17:39.131560"
+    },
+    {
+      "_id": "d64d00a2-f0f8-4c64-9ec7-4a2322fe049d",
+      "app_id": "app_4",
+      "peak_connection_count": 87,
+      "websocket_message_count": 129,
+      "api_message_count": 171,
+      "created_at": "2025-10-12T14:17:39.131579",
+      "updated_at": "2025-10-04T14:17:39.131581"
+    },
+    {
+      "_id": "a1dc20a5-f14d-44c1-8bd2-d968120c7fce",
+      "app_id": "app_5",
+      "peak_connection_count": 24,
+      "websocket_message_count": 160,
+      "api_message_count": 39,
+      "created_at": "2025-07-22T14:17:39.131591",
+      "updated_at": "2025-10-10T14:17:39.131593"
+    },
+    {
+      "_id": "1acc6e98-0683-426b-b8e8-2d8191dedea8",
+      "app_id": "app_6",
+      "peak_connection_count": 12,
+      "websocket_message_count": 322,
+      "api_message_count": 25,
+      "created_at": "2025-07-16T14:17:39.131605",
+      "updated_at": "2025-10-11T14:17:39.131609"
+    },
+    {
+      "_id": "41a0b881-3b3c-43f2-8280-c00f5fe3cff1",
+      "app_id": "app_7",
+      "peak_connection_count": 37,
+      "websocket_message_count": 304,
+      "api_message_count": 69,
+      "created_at": "2025-08-24T14:17:39.131634",
+      "updated_at": "2025-08-04T14:17:39.131638"
+    },
+    {
+      "_id": "57d4f194-b087-4335-8caa-13ba0c0827b4",
+      "app_id": "app_8",
+      "peak_connection_count": 15,
+      "websocket_message_count": 113,
+      "api_message_count": 218,
+      "created_at": "2025-10-13T14:17:39.131672",
+      "updated_at": "2025-09-01T14:17:39.131677"
+    },
+    {
+      "_id": "606d8d7b-bc4f-4252-8791-f7cce82456e0",
+      "app_id": "app_9",
+      "peak_connection_count": 55,
+      "websocket_message_count": 394,
+      "api_message_count": 189,
+      "created_at": "2025-08-24T14:17:39.131703",
+      "updated_at": "2025-08-28T14:17:39.131707"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "users": [
+    {
+      "_id": { "$oid": "6717c1a1f1a2b3c4d5e60111" },
+      "name": "Shoaib Ahmad",
+      "email": "shoaib@example.com",
+      "created_at": { "$date": "2025-01-05T10:15:30Z" }
+    },
+    {
+      "_id": { "$oid": "6717c1a1f1a2b3c4d5e60112" },
+      "name": "Ali Khan",
+      "email": "ali.khan@example.com",
+      "created_at": { "$date": "2025-02-12T09:25:10Z" }
+    },
+    {
+      "_id": { "$oid": "6717c1a1f1a2b3c4d5e60113" },
+      "name": "Fatima Noor",
+      "email": "fatima.noor@example.com",
+      "created_at": { "$date": "2025-03-18T12:40:00Z" }
+    }
+  ],
+
+  "categories": [
+    {
+      "_id": { "$oid": "6717c1a1f1a2b3c4d5e60221" },
+      "name": "Electronics"
+    },
+    {
+      "_id": { "$oid": "6717c1a1f1a2b3c4d5e60222" },
+      "name": "Home Appliances"
+    },
+    {
+      "_id": { "$oid": "6717c1a1f1a2b3c4d5e60223" },
+      "name": "Books"
+    }
+  ],
+
+  "products": [
+    {
+      "_id": { "$oid": "6717c1a1f1a2b3c4d5e60331" },
+      "name": "Smartphone X100",
+      "price": 899.99,
+      "category_id": { "$oid": "6717c1a1f1a2b3c4d5e60221" },
+      "stock": 25
+    },
+    {
+      "_id": { "$oid": "6717c1a1f1a2b3c4d5e60332" },
+      "name": "Microwave Oven 500W",
+      "price": 199.99,
+      "category_id": { "$oid": "6717c1a1f1a2b3c4d5e60222" },
+      "stock": 10
+    },
+    {
+      "_id": { "$oid": "6717c1a1f1a2b3c4d5e60333" },
+      "name": "Data Science Handbook",
+      "price": 39.99,
+      "category_id": { "$oid": "6717c1a1f1a2b3c4d5e60223" },
+      "stock": 50
+    }
+  ],
+
+  "orders": [
+    {
+      "_id": { "$oid": "6717c1a1f1a2b3c4d5e60441" },
+      "user_id": { "$oid": "6717c1a1f1a2b3c4d5e60111" },
+      "product_ids": [
+        { "$oid": "6717c1a1f1a2b3c4d5e60331" },
+        { "$oid": "6717c1a1f1a2b3c4d5e60333" }
+      ],
+      "total_amount": 939.98,
+      "status": "Delivered",
+      "order_date": { "$date": "2025-04-01T08:00:00Z" }
+    },
+    {
+      "_id": { "$oid": "6717c1a1f1a2b3c4d5e60442" },
+      "user_id": { "$oid": "6717c1a1f1a2b3c4d5e60112" },
+      "product_ids": [
+        { "$oid": "6717c1a1f1a2b3c4d5e60332" }
+      ],
+      "total_amount": 199.99,
+      "status": "Pending",
+      "order_date": { "$date": "2025-04-05T09:30:00Z" }
+    }
+  ],
+
+  "reviews": [
+    {
+      "_id": { "$oid": "6717c1a1f1a2b3c4d5e60551" },
+      "product_id": { "$oid": "6717c1a1f1a2b3c4d5e60331" },
+      "user_id": { "$oid": "6717c1a1f1a2b3c4d5e60113" },
+      "rating": 5,
+      "comment": "Excellent phone, great battery life!",
+      "created_at": { "$date": "2025-04-10T11:00:00Z" }
+    },
+    {
+      "_id": { "$oid": "6717c1a1f1a2b3c4d5e60552" },
+      "product_id": { "$oid": "6717c1a1f1a2b3c4d5e60333" },
+      "user_id": { "$oid": "6717c1a1f1a2b3c4d5e60111" },
+      "rating": 4,
+      "comment": "Good book, very informative.",
+      "created_at": { "$date": "2025-04-11T14:20:00Z" }
+    }
+  ]
+}
